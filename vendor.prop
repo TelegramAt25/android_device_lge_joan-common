@@ -159,6 +159,10 @@ vendor.display.hdr.config=/vendor/etc/hdr_tm_config.xml
 # Keyguard
 keyguard.no_require_sim=true
 
+# los2u - camera
+persist.sys.cam_front=5
+persist.sys.cam_rear=16,13
+
 # Media
 media.stagefright.enable-aac=true
 media.stagefright.enable-http=true
