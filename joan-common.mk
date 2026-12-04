@@ -184,7 +184,7 @@ PRODUCT_PACKAGES += \
 
 # FM packages
 PRODUCT_PACKAGES += \
-    RevampedFMRadio \
+	FM2 \
     libqcomfm_jni \
     qcom.fmradio
 
