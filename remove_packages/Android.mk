@@ -10,6 +10,23 @@ LOCAL_OVERRIDES_PACKAGES := \
     Maps \
     PrebuiltGmail \
     YouTube
+ifeq ($(AME_PERSONAL),true)
+LOCAL_OVERRIDES_PACKAGES := \
+    DeviceDiagnostics \
+    DynamicSystemInstallationService \
+    ExactCalculator \
+    Etar \
+    FederatedCompute \
+    HealthConnectController \
+    HealthConnectBackupRestore \
+    HotwordEnrollmentOKGoogleHEXAGON \
+    HotwordEnrollmentXGoogleHEXAGON \
+    LocalContactsBackup \
+    OnDevicePersonalization \
+    Profiles \
+    rkpdapp \
+    Seedvault
+endif
 LOCAL_UNINSTALLABLE_MODULE := true
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_SRC_FILES := /dev/null

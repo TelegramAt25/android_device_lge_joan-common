@@ -182,11 +182,13 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     LGEPocketMode
 
+ifneq ($(AME_PERSONAL),true)
 # FM packages
 PRODUCT_PACKAGES += \
 	FM2 \
     libqcomfm_jni \
     qcom.fmradio
+endif
 
 # Gatekeeper
 PRODUCT_PACKAGES += \
@@ -344,7 +346,11 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/privapp-permissions-joan.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-joan.xml \
+
+ifneq ($(AME_PERSONAL),true)
+PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/privapp-permissions-hotword.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-hotword.xml
+endif
 
 # Power
 PRODUCT_PACKAGES += \
@@ -377,11 +383,13 @@ PRODUCT_COPY_FILES += \
 
 $(call soong_config_set,lineage_recovery,bootloader_message_offset,128)
 
+ifneq ($(AME_PERSONAL),true)
 # RCS
 PRODUCT_PACKAGES += \
     com.android.ims.rcsmanager \
     PresencePolling \
     RcsService
+endif
 
 # Remove unwanted packages
 PRODUCT_PACKAGES += \
