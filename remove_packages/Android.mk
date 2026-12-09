@@ -23,6 +23,7 @@ LOCAL_OVERRIDES_PACKAGES := \
     HotwordEnrollmentOKGoogleHEXAGON \
     HotwordEnrollmentXGoogleHEXAGON \
     LocalContactsBackup \
+    ManagedProvisioning \
     OnDevicePersonalization \
     PrintRecommendationService \
     PrintSpooler \
