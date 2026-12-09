@@ -12,6 +12,7 @@ LOCAL_OVERRIDES_PACKAGES := \
     YouTube
 ifeq ($(AME_PERSONAL),true)
 LOCAL_OVERRIDES_PACKAGES := \
+    BuiltInPrintService \
     DeviceDiagnostics \
     DynamicSystemInstallationService \
     ExactCalculator \
@@ -23,6 +24,8 @@ LOCAL_OVERRIDES_PACKAGES := \
     HotwordEnrollmentXGoogleHEXAGON \
     LocalContactsBackup \
     OnDevicePersonalization \
+    PrintRecommendationService \
+    PrintSpooler \
     Profiles \
     rkpdapp \
     Seedvault
