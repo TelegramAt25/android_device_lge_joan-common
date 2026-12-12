@@ -108,6 +108,15 @@ PRODUCT_COPY_FILES += \
     $(TOPDIR)frameworks/native/data/etc/android.hardware.audio.pro.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.pro.xml \
     $(TOPDIR)frameworks/native/data/etc/android.hardware.audio.low_latency.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.low_latency.xml
 
+ifeq ($(AME_PERSONAL),true)
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.audio.ignore_effects=true \
+    af.thread.throttle=false \
+    audio.safemedia.bypass=true \
+    audio.safemedia.force=false \
+    audio.safemedia.csd.force=false
+endif
+
 # Boot animation
 TARGET_SCREEN_HEIGHT := 2880
 TARGET_SCREEN_WIDTH := 1440

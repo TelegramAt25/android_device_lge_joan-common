@@ -12,6 +12,7 @@ LOCAL_OVERRIDES_PACKAGES := \
     YouTube
 ifeq ($(AME_PERSONAL),true)
 LOCAL_OVERRIDES_PACKAGES := \
+    BookmarkProvider \
     BuiltInPrintService \
     DeviceDiagnostics \
     DynamicSystemInstallationService \
